@@ -1,4 +1,4 @@
-🛡️ AWS Ubuntu Server Hardening Lab
+AWS Ubuntu Server Hardening Lab
 
 A hands-on cloud security project demonstrating how to secure a freshly provisioned Ubuntu Linux EC2 instance on AWS using 10 foundational industry best practices.
 
